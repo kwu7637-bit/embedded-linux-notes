@@ -1,0 +1,25 @@
+# C/C++ 与 Linux 编译中间产物
+*.o
+*.i
+*.s
+*.a
+*.so
+*.so.*
+*.out
+*.exe
+*.ko
+*.mod.c
+*.symvers
+*.order
+build/
+
+# 第 1 周实验可执行产物
+step_demo
+mem_demo
+
+# 编辑器与系统临时文件
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*~
